@@ -1,6 +1,6 @@
 <!-- TODO: Replace PASTE_LOGO_IMAGE_URL_HERE with your logo image URL. -->
 <p align="center">
-  <img src="https://imagetourl.cloud/0gcr2ktm00hz.svg" alt="fomotrade.lol logo" width="180">
+  <img src="https://imagetourl.cloud/fzcz26h0tcqm.png" alt="fomotrade.lol logo" width="180">
 </p>
 
 <h1 align="center">fomotrade.lol</h1>
@@ -24,7 +24,7 @@
 
 <!-- TODO: Replace PASTE_SHOWCASE_IMAGE_URL_HERE with your showcase image URL. -->
 <p align="center">
-  <img src="https://imagetourl.cloud/uj6khmmjsphk.png" alt="fomotrade.lol showcase" width="100%">
+  <img src="https://imagetourl.cloud/2qhcvxk6s9ul.png" alt="fomotrade.lol showcase" width="100%">
 </p>
 
 ---

@@ -24,7 +24,7 @@
 
 <!-- TODO: Replace PASTE_SHOWCASE_IMAGE_URL_HERE with your showcase image URL. -->
 <p align="center">
-  <img src="https://imagetourl.cloud/2qhcvxk6s9ul.png" alt="fomotrade.lol showcase" width="100%">
+  <img src="https://imagetourl.cloud/7dgcbf2qmnkc.png" alt="fomotrade.lol showcase" width="100%">
 </p>
 
 ---

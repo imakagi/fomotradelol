@@ -19,7 +19,7 @@
   ·
   <a href="https://fomotrade.lol/claim">Claim Your @Handle</a>
   ·
-  <a href="https://t.me/fomotrade">Telegram</a>
+  <a href="https://t.me/fomotradelol">Telegram</a>
 </p>
 
 <!-- TODO: Replace PASTE_SHOWCASE_IMAGE_URL_HERE with your showcase image URL. -->
@@ -98,7 +98,7 @@ fomotrade.lol is **non-custodial**. Your wallet stays yours.
 
 - **Website:** [fomotrade.lol](https://fomotrade.lol)
 - **Claim your handle:** [fomotrade.lol/claim](https://fomotrade.lol/claim)
-- **Telegram:** [t.me/...comingSoon](https://t.me/...ComingSoon)
+- **Telegram:** [t.me/fomotradelol](https://t.me/fomotradelol)
 
 ---
 

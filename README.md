@@ -11,7 +11,7 @@
 
 <p align="center">
   The degen identity layer on Solana — claim your @handle, build your page with modular cards,
-  pick your House, and flex your bags from one shareable link.
+  see which House you land in, and flex your bags from one shareable link.
 </p>
 
 <p align="center">
@@ -62,9 +62,9 @@ Connect, flex and showcase everything from one page:
 - Receive tips, bounties and crypto through your page
 - Verified wallet ownership and badges to fight copycats
 
-## 🏠 Choose Your House
+## 🏠 See Which House You Land In
 
-Every degen belongs somewhere. Pick your allegiance and represent it on your profile:
+Every degen belongs somewhere. Your House is assigned randomly and represent it on your profile:
 
 - **House Wojak**
 - **House Chad**
@@ -75,7 +75,7 @@ Your House is part of your identity — with its own badges, stickers and energy
 ## How It Works
 
 1. **Claim your handle** at [fomotrade.lol/claim](https://fomotrade.lol/claim)
-2. **Choose your House** — Wojak, Chad or Doge
+2. **See Which House You Land In** — Wojak, Chad or Doge
 3. **Connect and verify your wallet** to prove ownership and unlock verified badges
 4. **Customise your cards** — portfolio, pinned tokens, calls, PnL and links
 5. **Share your page** anywhere: `fomotrade.lol/@you`
@@ -104,5 +104,5 @@ fomotrade.lol is **non-custodial**. Your wallet stays yours.
 
 <p align="center">
   <strong>Built for degens on Solana.</strong><br>
-  Claim your handle. Pick your House. Flex your bags.
+  Claim your handle. see which House you land in. Flex your bags.
 </p>
